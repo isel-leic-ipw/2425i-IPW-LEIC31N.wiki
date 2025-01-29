@@ -2,7 +2,7 @@
 
 - 0:00-01:00 - LEIC33D-G00 - 11111, 22222, 33333 (Exemplo)
 - 9:00-10:00 - available, edit with group number and student numbers
-- 11:00-12:00 - available, edit with group number and student numbers
+- 11:00-12:00 - LEIC33D-G08 - 51682, 51642, 51690
 - 12:00-13:00 - LEIC33D-G04 - 51820, 51391, 51634
 
 # Friday, 2025-01-31
