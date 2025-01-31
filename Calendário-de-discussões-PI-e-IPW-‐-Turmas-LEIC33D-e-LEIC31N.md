@@ -23,5 +23,5 @@ Editem o ficheiro e marquem num horário disponível. Cada horário tem a indica
 
 # Quinta-Feira, 2025-02-05
 - 09:30-10:30 (presencial) - LEIC33D-G07 - 49448
-- 10:30-11:30 (presencial) - available, edit with group number and student numbers
+- 10:30-11:30 (presencial) - LEIC33D-G02 - 51423, 51766, 51618
 - 11:30-12:30 (presencial) - LEIC33D-G01 - 51619, 51271, 51620
