@@ -36,7 +36,7 @@ Editem o ficheiro e marquem num horário disponível. Cada horário tem a indica
 - 10:30-11:30 (remoto) - LEIC31N-G01 - 36834, 42146
 
 # Segunda-Feira, 2025-02-10
-- 18:00-19:00 (remoto) - available, edit with group number and student numbers
+- 18:00-19:00 (remoto) - LEIC33D-G12 - 51544, 51585, 51846
 - 19:00-20:00 (remoto) - LEIC31N-G05 - 35352, 48063, 48065
 - 21:00-22:00 (remoto) - available, edit with group number and student numbers
 - 22:00-23:00 (remoto) - available, edit with group number and student numbers
